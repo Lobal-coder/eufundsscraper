@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:44:34.760Z",
+  "generatedAt": "2026-12-11T21:52:07.918Z",
   "items": [
     {
       "title": "Space critical EEE components for EU non-dependence",
@@ -846,16 +846,20 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-CB"
     },
     {
+      "title": "European Higher Education Area (EHEA)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA"
+    },
+    {
+      "title": "National Academic Recognition Information Centres (NARIC)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC"
+    },
+    {
       "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07"
     },
     {
       "title": "Assessing the effect of airport operations on air quality and noise in nearby communities",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-20"
-    },
-    {
-      "title": "MSCA Staff Exchanges 2027",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-SE-01-01"
     },
     {
       "title": "Enhanced electric operation and battery durability (ZEWT Partnership)",
@@ -902,6 +906,10 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04"
     },
     {
+      "title": "MSCA Staff Exchanges 2027",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-SE-01-01"
+    },
+    {
       "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters. Priority Criminal Matters",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JCOO-CRIMINAL"
     },
@@ -934,24 +942,36 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03"
     },
     {
+      "title": "MSCA COFUND 2027",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01"
+    },
+    {
       "title": "MSCA Choose Europe for Science 2027",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-02-01"
     },
     {
-      "title": "MSCA COFUND 2027",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01"
+      "title": "Innovation Fund 2026 – Maritime",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-MAR"
+    },
+    {
+      "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP"
+    },
+    {
+      "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP"
     },
     {
       "title": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-CTM-CRM"
     },
     {
-      "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP"
+      "title": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS"
     },
     {
-      "title": "Innovation Fund 2026 – Maritime",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-MAR"
+      "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP"
     },
     {
       "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
@@ -962,28 +982,16 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-LOWTEMP"
     },
     {
-      "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL"
-    },
-    {
-      "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP"
-    },
-    {
-      "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP"
-    },
-    {
-      "title": "Fixed Premium Auction for RFNBO hydrogen production",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL"
-    },
-    {
       "title": "Innovation Fund 2026 – SME",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-SME"
     },
     {
-      "title": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS"
+      "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL"
+    },
+    {
+      "title": "Fixed Premium Auction for RFNBO hydrogen production",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL"
     },
     {
       "title": "European Film Distribution",
