@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:37:43.455Z",
+  "generatedAt": "2026-12-20T10:43:31.702Z",
   "items": [
     {
       "title": "Space critical EEE components for EU non-dependence",
@@ -1042,10 +1042,6 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA"
     },
     {
-      "title": "Pillar III: Science comes to town 2029",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03"
-    },
-    {
       "title": "Pillar III: Promoting public engagement in R&I and scientific literacy",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04"
     },
@@ -1060,6 +1056,10 @@
     {
       "title": "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01"
+    },
+    {
+      "title": "Pillar III: Science comes to town 2029",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03"
     },
     {
       "title": "MSCA COFUND 2027",
@@ -1164,6 +1164,10 @@
     {
       "title": "Skills and Talent Development",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-TRAINING"
+    },
+    {
+      "title": "Capacity Building in Higher Education: Cross-Regional",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL"
     },
     {
       "title": "Capacity Building in Higher Education: Latin America",
@@ -1342,20 +1346,8 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-02"
     },
     {
-      "title": "Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-03"
-    },
-    {
       "title": "Call for proposals to contribute to the organisation of conferences (DG SANTE) - OA-g-26-27",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-11"
-    },
-    {
-      "title": "Call for proposals to facilitate the use of emerging AI tools in primary care and the required health workforce skills (DG SANTE) - HS-g-26-16",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-06"
-    },
-    {
-      "title": "Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-10"
     },
     {
       "title": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
