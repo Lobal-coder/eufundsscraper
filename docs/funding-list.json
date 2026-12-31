@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:42:24.922Z",
+  "generatedAt": "2026-12-31T12:58:05.535Z",
   "items": [
     {
       "title": "Space critical EEE components for EU non-dependence",
@@ -870,16 +870,16 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-09"
     },
     {
-      "title": "Optical Connectivity for Massive AI",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06"
-    },
-    {
       "title": "SNS Operational CSA",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-01"
     },
     {
       "title": "End-to-end AI-native Smart Networks and Services",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-08"
+    },
+    {
+      "title": "Non-Terrestrial Networks (NTN)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-03"
     },
     {
       "title": "Quantum Internet",
@@ -898,8 +898,8 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02"
     },
     {
-      "title": "Non-Terrestrial Networks (NTN)",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-03"
+      "title": "Optical Connectivity for Massive AI",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06"
     },
     {
       "title": "R&I in Support of the Clean Industrial Deal: Clean Technologies for Climate Action",
@@ -954,12 +954,12 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC"
     },
     {
-      "title": "ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T02-AI"
+      "title": "Developing a European quality assurance framework for educational technology (EdTech)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T01-EdTech"
     },
     {
-      "title": "Capacity building for advisory and support services on evidence-based school improvement",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-CB"
+      "title": "UCPM response emergency actions",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/UCPM-2027-RESPONSE-IBA"
     },
     {
       "title": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
@@ -1030,6 +1030,10 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA"
     },
     {
+      "title": "Pillar III: Science comes to town 2029",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03"
+    },
+    {
       "title": "Pillar III: Promoting public engagement in R&I and scientific literacy",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04"
     },
@@ -1044,10 +1048,6 @@
     {
       "title": "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01"
-    },
-    {
-      "title": "Pillar III: Science comes to town 2029",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03"
     },
     {
       "title": "MSCA COFUND 2027",
